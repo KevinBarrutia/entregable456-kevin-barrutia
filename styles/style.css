@@ -1,3 +1,7 @@
+/*----------------------------------
+--------- Reseteo de valores -------
+------------------------------------*/
+
 *,
 *::before,
 *::after{
@@ -6,7 +10,71 @@
     box-sizing: border-box;
 }
 
+/*----------------------------------
+--------- Valores principales -------
+------------------------------------*/
+
 img{
     width: 80px;
     height: 50px;
+}
+
+body{
+    font-family:monospace, 'Courier New', Courier;
+    background-color: rgb(219, 193, 90);
+    color:#000000;
+    line-height: 1.5;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+/*----------------------
+--------- Header -------
+------------------------*/
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1rem;
+}
+
+/*----------------------------------
+--------- Contenido Principal -------
+------------------------------------*/
+
+.layout{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+/*---------------------
+--------- CARTA -------
+-----------------------*/
+
+.nav-carta{
+    border: 1px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-carta h2, button{
+    margin: 0.5rem 1rem;
+}
+
+.carta{
+    border: 1px solid red;
+}
+
+/*---------------------
+--------- MENÚ -------
+-----------------------*/
+
+.mi-menu{
+    border: 1px solid red;
 }
