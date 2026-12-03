@@ -33,6 +33,10 @@ body{
 ------------------------*/
 
 header{
+    color: antiquewhite;
+    background-color: rgb(47, 37, 6);
+    margin: 1rem auto;
+    border-radius: 7px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -57,7 +61,7 @@ header{
 -----------------------*/
 
 .nav-carta{
-    border: 1px solid red;
+    border: 1px solid rgb(208, 184, 184);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -68,13 +72,60 @@ header{
 }
 
 .carta{
-    border: 1px solid red;
+    border: 1px solid rgb(208, 184, 184);
+    border-radius: 7px;
+    background: #d4cdab;
+}
+
+h3 {
+    padding: 0.5rem 1rem;
 }
 
 /*---------------------
 --------- MENÚ -------
 -----------------------*/
 
-.mi-menu{
-    border: 1px solid red;
+.menu{
+    border: 1px solid rgb(208, 184, 184);
+    border-radius: 7px;
+    background: #d4cdab;
+}
+
+.platos-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.platos-header p{
+    padding: 0.5rem 1rem;
+}
+
+.guardar-menu{
+    border: 1px solid rgb(208, 184, 184);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.guardar-menu button{
+    padding: 0.5rem;
+}
+
+/*---------------------
+--------- FOOTER -------
+-----------------------*/
+
+footer{
+    color: antiquewhite;
+    background-color: rgb(47, 37, 6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 7px;
+
 }

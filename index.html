@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/style.css">
     <script src="js/script.js" defer></script>
+    <script src="js/functions.js" defer></script>
     <title>Restaurante La Sazón</title>
 </head>
 <body>
@@ -21,63 +22,99 @@
                 <button type="button">Otras opciones</button>
             </div>
 
-            <div class="platos-principales">
-                <button class="plato comida1" type="button">
+            <div class="platos">
+                
+                <h3>Platos Principales</h3>
+
+                <!-- <button class="plato comida1" type="button">
                     <img src="img/comida1.png" alt="comida 1" id="plato1-img">
-                    <p id="plato1-nombre">Comida 1</p>
+                    <p id="plato1-nombre">Plato 1</p>
                 </button>
-                <button class="plato comida1" type="button">
+                <button class="plato comida2" type="button">
                     <img src="img/comida1.png" alt="comida 1" id="plato1-img">
-                    <p id="plato1-nombre">Comida 1</p>
-                </button><button class="plato comida1" type="button">
-                    <img src="img/comida1.png" alt="comida 1" id="plato1-img">
-                    <p id="plato1-nombre">Comida 1</p>
-                </button><button class="plato comida1" type="button">
-                    <img src="img/comida1.png" alt="comida 1" id="plato1-img">
-                    <p id="plato1-nombre">Comida 1</p>
-                </button>
+                    <p id="plato1-nombre">Plato 2</p>
+                </button><button class="plato comida3" type="button">
+                    <img src="img/comida2.png" alt="comida 1" id="plato1-img">
+                    <p id="plato1-nombre">Plato 3</p>
+                </button><button class="plato comida4" type="button">
+                    <img src="img/comida3.png" alt="comida 1" id="plato1-img">
+                    <p id="plato1-nombre">Plato 4</p>
+                </button> -->
             </div>
 
             <div class="postres">
-                <button class="postre postre1" type="button">
+
+                <h3>Postres</h3>
+
+                <!-- <button class="postre postre1" type="button">
                     <img src="img/postre1.png" alt="comida 1" id="postre1-img">
-                    <p id="postre1-nombre">Comida 1</p>
+                    <p id="postre1-nombre">Postre 1</p>
                 </button>
-                <button class="postre postre1" type="button">
+                <button class="postre postre2" type="button">
                     <img src="img/postre1.png" alt="comida 2" id="postre2-img">
-                    <p id="postre2-nombre">Comida 1</p>
+                    <p id="postre2-nombre">Postre 2</p>
                 </button>
-                <button class="postre postre1" type="button">
+                <button class="postre postre3" type="button">
                     <img src="img/postre1.png" alt="comida 3" id="postre3-img">
-                    <p id="postre3-nombre">Comida 1</p>
+                    <p id="postre3-nombre">Postre 3</p>
                 </button>
-                <button class="postre postre1" type="button">
+                <button class="postre postre4" type="button">
                     <img src="img/postre1.png" alt="comida 4" id="postre4-img">
-                    <p id="postre4-nombre">Comida 1</p>
-                </button>
+                    <p id="postre4-nombre">Postre 4s</p>
+                </button> -->
             </div>
 
             <div class="bebidas">
-                <button class="bebida bebida1" type="button">
+
+                <h3>Bebidas</h3>
+
+                <!-- <button class="bebida bebida1" type="button">
                     <img src="img/bebida1.png" alt="bebida 1" id="bebida1-img">
-                    <p id="bebida1-nombre">Comida 1</p>
+                    <p id="bebida1-nombre">Bebida 1</p>
                 </button>
-                <button class="bebida bebida1" type="button">
-                    <img src="img/bebida1.png" alt="bebida 1" id="bebida1-img">
-                    <p id="bebida1-nombre">Comida 1</p>
-                </button>
-                <button class="bebida bebida1" type="button">
-                    <img src="img/bebida1.png" alt="bebida 1" id="bebida1-img">
-                    <p id="bebida1-nombre">Comida 1</p>
-                </button>
-                <button class="bebida bebida1" type="button">
-                    <img src="img/bebida1.png" alt="bebida 1" id="bebida1-img">
-                    <p id="bebida1-nombre">Comida 1</p>
-                </button>
+                <button class="bebida bebida2" type="button">
+                    <img src="img/bebida1.png" alt="bebida 2" id="bebida1-img">
+                    <p id="bebida1-nombre">Bebida 2</p>
+                </button> -->
             </div>
         </section>
-        <aside class="mi-menu">
+        <aside class="menu">
             <h2>Mi menú</h2>
+            <div class="mi-menu">
+                <div class="mi-menu platos">
+                    <div class="platos-header">
+                        <h3>Platos Seleccionados</h3>
+                        <p>Contador</p>
+                    </div>
+                    <button class="bebida bebida2" type="button">
+                        <img src="img/bebida1.png" alt="bebida 2" id="bebida1-img">
+                        <p id="bebida1-nombre">Bebida 2</p>
+                    </button>
+                </div>
+                <div class="mi-menu postres">
+                    <div class="platos-header">
+                        <h3>Postres Seleccionados</h3>
+                        <p>Contador</p>
+                    </div>
+                    <button class="bebida bebida2" type="button">
+                        <img src="img/bebida1.png" alt="bebida 2" id="bebida1-img">
+                        <p id="bebida1-nombre">Bebida 2</p>
+                    </button>
+                </div>
+                <div class="mi-menu bebidas">
+                    <div class="platos-header">
+                        <h3>Bebidas Seleccionadas</h3>
+                        <p>Contador</p>
+                    </div>
+                    <button class="bebida bebida2" type="button">
+                        <img src="img/bebida1.png" alt="bebida 2" id="bebida1-img">
+                        <p id="bebida1-nombre">Bebida 2</p>
+                    </button>
+                </div>
+            </div>
+            <div class="guardar-menu">
+                <button type="button">Guardar menú</button>
+            </div>
             
         </aside>
     </main>
