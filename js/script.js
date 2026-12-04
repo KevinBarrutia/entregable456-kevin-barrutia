@@ -1,0 +1,1 @@
+const dish1 = new Dish("plato", )

@@ -1,16 +1,35 @@
+/* for (let i = 1; i <= cantidadDevolver; i++) {
+        let cantidad = Math.floor(Math.random() * numeroMaximo) + 1;
 
-function numerosAleatorios() {
-    
+        const estaEnLista = array.filter(num => num === i);
+
+        if (estaEnLista === undefined) {
+            array.push(cantidad);
+        }
+    }
+
+    contador = 1; */
+
+function numerosAleatorios(cantidadDevolver, numeroMaximo) {
+  let array = [];
+
+  while (array.length < cantidadDevolver) {
+    let numero = Math.floor(Math.random() * numeroMaximo) + 1;
+
+    const estaEnLista = array.find(num => num === numero);
+
+    if (estaEnLista == undefined) {
+      array.push(numero);
+    }
+  }
+
+ return array;
 }
 
 
 function crearElementos(elemento, nombre, cantidad){
 
-    let arrayNumeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
     const comidasRandom = Math.floor(Math.random() * cantidad) + 1;
-
-    const numeroAleatorio = arrayNumeros.reduce;
 
     const btn = document.createElement("button");
     btn.setAttribute("class", `${nombre} ${nombre}1`);
