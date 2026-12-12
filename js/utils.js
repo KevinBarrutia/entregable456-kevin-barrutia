@@ -1,30 +1,35 @@
-import { Menu } from "./Menu.js";
-
-export function numerosAleatorios(cantidadDevolver, numeroMaximo) {
+export function randomNumberArray(quantityReturn, maxNumber) {
   let array = [];
 
-  while (array.length < cantidadDevolver) {
-    let numero = Math.floor(Math.random() * numeroMaximo) + 1;
+  while (array.length < quantityReturn) {
+    let number = Math.floor(Math.random() * maxNumber) + 1;
 
-    const estaEnLista = array.find(num => num === numero);
+    const isInList = array.find(num => num === number);
 
-    if (estaEnLista == undefined) {
-      array.push(numero);
+    if (isInList === undefined) {
+      array.push(number);
     }
   }
 
  return array;
 }
 
-// parametro Menu: objeto menu1 instanciado
-const arrayPlatos = ['platos','postres','bebidas']
-export function mostrarPlatos(Menu){
-  arrayPlatos.forEach(plato =>{
-    const carta = document.querySelector(`.carta-${plato}`);
+const arrayMenu = ['dishes','desserts','drinks']
 
-    Menu.dishes[plato].forEach(comida => {
-      const obj = comida.crearElemento();
-      carta.append(obj);
+// Función que recorre las categorias: 
+// 1. por cada una se obtiene primero el elemento donde será insertado
+// 2. Se recorre el objeto (pasado como parámetro) 
+// Menu[dish] siendo dish el tipo de categoria (arrays dentro del objeto literal en Menu.js)
+// 3. por cada objeto se crea una constante donde se guarda el elemento creado con createElement()
+// 4. finalmente se agrega dentro del elemento obtenido en el paso 1.
+// parametro Menu: objeto menu instanciado
+export function showDishes(Menu){
+  arrayMenu.forEach(dish =>{
+    const menuElement = document.querySelector(`.menu-${dish}`);
+
+    Menu.dishes[dish].forEach(dishObject => {
+      const divELement = dishObject.createElement();
+      menuElement.append(divELement);
     });
 
   });
