@@ -60,18 +60,18 @@ header{
 --------- CARTA -------
 -----------------------*/
 
-.nav-carta{
+.nav-menu{
     border: 1px solid rgb(208, 184, 184);
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.nav-carta h2, button{
+.nav-menu h2, button{
     margin: 0.5rem 1rem;
 }
 
-.carta{
+.menu{
     border: 1px solid rgb(208, 184, 184);
     border-radius: 7px;
     background: #d4cdab;
@@ -81,34 +81,39 @@ h3 {
     padding: 0.5rem 1rem;
 }
 
-.carta-platos,
-.carta-postres,
-.carta-bebidas{
+.menu-dishes,
+.menu-desserts,
+.menu-drinks{
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(4,1fr);
     gap: 1rem;
     padding: 1rem;
 }
 
-.carta-card{
+/* DOM CLASSES */
+.menu-card{
     background-color: rgb(192, 212, 119);
     border: 1px solid rgb(208, 184, 184);
-    padding: 0.5rem 1rem;
+    padding: 0.5rem 0.5rem;
     display: grid;
     justify-content: center;
     align-items: center;
+    margin: 0 auto;
+    max-width: 100px;
 }
 
-.carta-card:hover{
+.menu-card:hover{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
     cursor: pointer;
 }
 
-.carta-card .selected{
+.menu-card .selected{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
 }
+/* DOM CLASSES */
+
 
 /*---------------------
 --------- MENÚ -------
@@ -121,20 +126,21 @@ h3 {
     padding: 1rem;
 }
 
-.mi-menu-header{
+.my-menu-header{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.mi-menu{
+.my-menu{
     padding: 0.5rem 1rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
 }
 
-.mi-menu-card{
+/* DOM CLASSES */
+.my-menu-card{
     background-color: rgb(192, 212, 119);
     border: 1px solid rgb(208, 184, 184);
     padding: 0.5rem 1rem;
@@ -143,18 +149,20 @@ h3 {
     align-items: center;
 }
 
-.mi-menu-card:hover{
+.my-menu-card:hover{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
     cursor: pointer;
 }
 
-.mi-menu-card .selected{
+.my-menu-card .selected{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
 }
+/* DOM CLASSES */
 
-.guardar-menu{
+
+.save-menu{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -162,7 +170,7 @@ h3 {
     margin-top: 1rem;
 }
 
-.guardar-menu button{
+.save-menu button{
     padding: 0.5rem;
 }
 

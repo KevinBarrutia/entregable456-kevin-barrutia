@@ -1,7 +1,7 @@
-import { numerosAleatorios } from "./utils.js";
+import { randomNumberArray } from "./utils.js";
 import { Dish } from "./Dish.js";
 
-/* LÓGICA:
+/* LÓGICA MOSTRAR COMIDAS ALEATORIAS:
     1. El método crearSelección en Menu.js llama a la función numerosAleatorios()
     de utils.js.
     2. Por cada número se instancia un objeto de la clase Dish (se crea un plato de tipo principal, postra, bebida)
@@ -10,63 +10,44 @@ import { Dish } from "./Dish.js";
     el método crearElemento de la clase Dish.
     5. Se muestran todo.
 */
-
 export class Menu{
-    
     constructor(){
         this.dishes = {
-            platos :  [],
-            postres : [],
-            bebidas : []
+            dishes :  [],
+            desserts : [],
+            drinks : []
         };
-
         this.chosenDishes = {
-            principal : [],
-            postre : [],
-            bebida : []
+            dishes : [],
+            desserts : [],
+            drinks : []
         };
-
-
     };
 
     // Método que genera una nueva selección aleatoria de platos sin repeticiones
-    crearSeleccion(categoria){
-        let arrayNumeros;
+    // Aquí categoria es el nombre que lleva la imagen
+    createSelection(category){
+        let arrayNumbers;
         
-        /* if (categoria === 'bebida') {
-            arrayNumeros = numerosAleatorios(2, 5);
-        }else{
-            arrayNumeros = numerosAleatorios(4, 10);
-        } */
-        switch (categoria) {
+        switch (category) {
             case 'comida':
-                arrayNumeros = numerosAleatorios(4, 10);
-                arrayNumeros.forEach(number => {
-                    this.dishes.platos.push(new Dish(categoria, number, categoria, `../img${categoria}${number}`));
+                arrayNumbers = randomNumberArray(4, 10);
+                arrayNumbers.forEach(number => {
+                    this.dishes.dishes.push(new Dish(category, number, category, `../img${category}${number}`));
                 });
                 break;
             case 'postre':
-                arrayNumeros = numerosAleatorios(4, 10);
-                arrayNumeros.forEach(number => {
-                    this.dishes.postres.push(new Dish(categoria, number, categoria, `../img${categoria}${number}`));
+                arrayNumbers = randomNumberArray(4, 10);
+                arrayNumbers.forEach(number => {
+                    this.dishes.desserts.push(new Dish(category, number, category, `../img${category}${number}`));
                 });
                 break;
             case 'bebida':
-                arrayNumeros = numerosAleatorios(2, 5);
-                arrayNumeros.forEach(number => {
-                    this.dishes.bebidas.push(new Dish(categoria, number, categoria, `../img${categoria}${number}`));
+                arrayNumbers = randomNumberArray(2, 5);
+                arrayNumbers.forEach(number => {
+                    this.dishes.drinks.push(new Dish(category, number, category, `../img${category}${number}`));
                 });
                 break;
             }
-        
-        /* arrayNumeros.forEach(number => {
-            const dish = new Dish(categoria, number, categoria, `../img/${categoria}${number}`);
-            this.dishes.principal.append(dish);
-            
-            this.dishes.principal.push(new Dish(categoria, number, categoria, `../img${categoria}${number}`));
-
-        }); */
     }
-
-    
 }

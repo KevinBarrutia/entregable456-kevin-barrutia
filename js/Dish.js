@@ -7,19 +7,19 @@ export class Dish{
     }
 
     // Método que construye y devuelve el elemento DOOM
-    crearElemento(){
-        const elemento_div = document.createElement("div");
-        elemento_div.classList.add(".carta-card");
+    createElement(){
+        const element_div = document.createElement("div");
+        element_div.classList.add("menu-card");
 
-        const elemento_img = document.createElement("img");
-        elemento_img.setAttribute("src",`../img/${this.name}${this.number}.png`);
+        const element_img = document.createElement("img");
+        element_img.setAttribute("src",`../img/${this.name}${this.number}.png`);
 
-        const elemento_span = document.createElement("span");
-        elemento_span.textContent = `${this.name} ${this.number}`;
+        const element_span = document.createElement("span");
+        element_span.textContent = `${this.name} ${this.number}`;
 
-        elemento_div.append(elemento_img, elemento_span);
+        element_div.append(element_img, element_span);
 
-        return elemento_div;
+        return element_div;
     }
 
 
