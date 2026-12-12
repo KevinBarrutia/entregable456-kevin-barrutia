@@ -16,17 +16,16 @@ export function numerosAleatorios(cantidadDevolver, numeroMaximo) {
  return array;
 }
 
-// parametro categoria: div del documento donde insertaremos los platos
-// parametro 
+// parametro Menu: objeto menu1 instanciado
 const arrayPlatos = ['platos','postres','bebidas']
-const cartaPlatos = null;
-const cartaPostres = null;
-const cartaBebidas = null;
-export function mostrarPlatos(categoria, Menu){
+export function mostrarPlatos(Menu){
   arrayPlatos.forEach(plato =>{
-    const carta = document.querySelector(`carta-${plato}`);
+    const carta = document.querySelector(`.carta-${plato}`);
 
-    Menu.dishes.categoria
+    Menu.dishes[plato].forEach(comida => {
+      const obj = comida.crearElemento();
+      carta.append(obj);
+    });
 
   });
 }
