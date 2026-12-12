@@ -1,40 +1,39 @@
-class Dish{
+export class Dish{
     constructor(category, number, name, image){
-        this.category = category;
-        this.number = number;
-        this.name = name;
-        this.image = image;
+        this.category = category; // Principal, postre o bebida contador y define que todo este cubierto
+        this.number = number; // numero de la imagen
+        this.name = name; // nombre del span
+        this.image = image; // src de la imagen
     }
 
     // Método que construye y devuelve el elemento DOOM
+    crearElemento(){
+        const elemento_div = document.createElement("div");
+        elemento_div.classList.add(".carta-card");
 
-    mostrarPlatos(cantidad, numMaximo, nombre, elemento) {
-        
-        const arrayNumeros = numerosAleatorios(cantidad, numMaximo);
+        const elemento_img = document.createElement("img");
+        elemento_img.setAttribute("src",`../img/${this.name}${this.number}.png`);
 
-        for (let i = 1; i <= arrayNumeros.length; i++) {
+        const elemento_span = document.createElement("span");
+        elemento_span.textContent = `${this.name} ${this.number}`;
 
-            let number = arrayNumeros[i];
+        elemento_div.append(elemento_img, elemento_span);
 
-            const btn = document.createElement("button");
-            btn.setAttribute("class", `${nombre} ${nombre}${i}`);
-            btn.setAttribute("type", "button");
-            
-            const img = document.createElement("img");
-            img.setAttribute("src",`img/${nombre}${number}.png`);
-            img.setAttribute("id", `${nombre}${number}`);
+        return elemento_div;
+    }
 
-            const p = document.createElement("p");
-            p.textContent = `${nombre} ${number}`;
-
-            btn.append(img, p);
-
-            elemento.append(btn)
-        }
-    };
 
     // Método que marque o desmarque el plato como seleccionado, actualizando su aspecto.
 
-    // recibo los numeros randoms de utils.js y luego creo cada plato
-    
+    /* marcarElemento(elemento, categoria){
+
+        const categoria = document.querySelectorAll(`.${categoria}`);
+        
+        categoria.forEach(element => {
+            element.classList.remove("selected");
+        });
+
+        elemento.classList.add("selected")
+    } */
+
 }

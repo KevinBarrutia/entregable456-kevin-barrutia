@@ -81,6 +81,35 @@ h3 {
     padding: 0.5rem 1rem;
 }
 
+.carta-platos,
+.carta-postres,
+.carta-bebidas{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.carta-card{
+    background-color: rgb(192, 212, 119);
+    border: 1px solid rgb(208, 184, 184);
+    padding: 0.5rem 1rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.carta-card:hover{
+    background-color:rgb(134, 107, 70) ;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.carta-card .selected{
+    background-color:rgb(134, 107, 70) ;
+    color: #ffffff;
+}
+
 /*---------------------
 --------- MENÚ -------
 -----------------------*/
@@ -89,20 +118,43 @@ h3 {
     border: 1px solid rgb(208, 184, 184);
     border-radius: 7px;
     background: #d4cdab;
+    padding: 1rem;
 }
 
-.platos-header{
+.mi-menu-header{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.platos-header p{
+.mi-menu{
     padding: 0.5rem 1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.mi-menu-card{
+    background-color: rgb(192, 212, 119);
+    border: 1px solid rgb(208, 184, 184);
+    padding: 0.5rem 1rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.mi-menu-card:hover{
+    background-color:rgb(134, 107, 70) ;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.mi-menu-card .selected{
+    background-color:rgb(134, 107, 70) ;
+    color: #ffffff;
 }
 
 .guardar-menu{
-    border: 1px solid rgb(208, 184, 184);
     display: flex;
     align-items: center;
     justify-content: center;
