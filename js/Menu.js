@@ -1,5 +1,5 @@
 import { randomNumberArray } from "./utils.js";
-import { Dish } from "./Dish.js";
+import { Dish } from "./dish.js"; // ¿?
 
 /* LÓGICA MOSTRAR COMIDAS ALEATORIAS:
     1. El método crearSelección en Menu.js llama a la función numerosAleatorios()
@@ -10,6 +10,18 @@ import { Dish } from "./Dish.js";
     el método crearElemento de la clase Dish.
     5. Se muestran todo.
 */
+
+/**
+ * !IMPORTANTE: entender la diferencia entre metodos que 
+ * ! ingresan contenido a los atributos de clase sobre otros que
+ * ! manipulan el contenido pero no directamente: en cambio
+ * ! necesistan la instancia de la clase para funcionar.
+ * ! Es decir trabajan sobre las propiedades con contenido antes completado
+ * ! por los métodos que los llenan. 
+ * 
+ * ! Corrección: --> tiempos de ejecución.
+ */
+
 export class Menu{
     constructor(){
         this.dishes = {
@@ -23,6 +35,22 @@ export class Menu{
             drinks : []
         };
     };
+
+    // Método para seleccionar un plato y deseleccionar el resto:
+    // param category ``: clave de cada categoria de platos (de cada -array-) en el objeto literal dishes
+    selectDishes(category){
+        
+    }
+
+
+    /* selectDishes(category){
+        this.dishes[category].forEach(dish => {
+            this.dishes[category].foreach(dish => { dish.classList.remove(".selected") });
+            // dish.classList.add(".selected");
+            selectDish(dish); 
+        });
+    } 
+    */
 
     // Método que genera una nueva selección aleatoria de platos sin repeticiones
     // Aquí categoria es el nombre que lleva la imagen

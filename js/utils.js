@@ -14,9 +14,9 @@ export function randomNumberArray(quantityReturn, maxNumber) {
  return array;
 }
 
-const arrayMenu = ['dishes','desserts','drinks']
+export const arrayMenu = ['dishes','desserts','drinks']
 
-// Función que recorre las categorias: 
+// Función que recorre las categorias:
 // 1. por cada una se obtiene primero el elemento donde será insertado
 // 2. Se recorre el objeto (pasado como parámetro) 
 // Menu[dish] siendo dish el tipo de categoria (arrays dentro del objeto literal en Menu.js)
@@ -34,3 +34,7 @@ export function showDishes(Menu){
 
   });
 }
+
+/* export function selectDishes(category){
+
+} */
