@@ -4,6 +4,7 @@ export class Dish {
     this.number = number; // numero de la imagen
     this.name = name; // nombre del span
     this.image = image; // src de la imagen
+    this.element = null; // se guarda el elemento una ves se crea.
   }
 
   // Método que construye y devuelve el elemento DOOM
@@ -19,26 +20,16 @@ export class Dish {
 
     element_div.append(element_img, element_span);
 
+    this.element = element_div;
+
     return element_div;
   }
 
-  /**
-   * Método que selecciona o deselecciona el plato visualmente
-   * @param {HTMLElement} dish - Elemento .card del menu
-   */
-  selectDish(dish) {
-    dish.classList.add(".selected");
+  selectDish(value) {
+    if (value) {
+      this.element.classList.add("selected");
+    }else{
+      this.element.classList.remove("selected");
+    }
   }
-
-  // Método que marque o desmarque el plato como seleccionado, actualizando su aspecto.
-  /* selectDish(element, category){
-
-        const categoryList = document.querySelectorAll(`.${category}`);
-        
-        categoryList.forEach(element => {
-            element.classList.remove("selected");
-        });
-
-        element.classList.add("selected");
-    } */
 }

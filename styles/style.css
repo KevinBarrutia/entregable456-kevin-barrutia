@@ -22,7 +22,6 @@ img{
 body{
     font-family:monospace, 'Courier New', Courier;
     background-color: rgb(219, 193, 90);
-    color:#000000;
     line-height: 1.5;
     margin: 0 auto;
     max-width: 1000px;
@@ -74,7 +73,9 @@ header{
 .menu{
     border: 1px solid rgb(208, 184, 184);
     border-radius: 7px;
-    background: #d4cdab;
+    background-color: #d4cdab;
+    color: #000000;
+    padding: 1rem;
 }
 
 h3 {
@@ -100,6 +101,7 @@ h3 {
     align-items: center;
     margin: 0 auto;
     max-width: 100px;
+    color: #000000;
 }
 
 .menu-card:hover{
@@ -108,7 +110,7 @@ h3 {
     cursor: pointer;
 }
 
-.menu-card .selected{
+.menu-card.selected{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
 }
@@ -118,13 +120,6 @@ h3 {
 /*---------------------
 --------- MENÚ -------
 -----------------------*/
-
-.menu{
-    border: 1px solid rgb(208, 184, 184);
-    border-radius: 7px;
-    background: #d4cdab;
-    padding: 1rem;
-}
 
 .my-menu-header{
     display: flex;
@@ -155,12 +150,11 @@ h3 {
     cursor: pointer;
 }
 
-.my-menu-card .selected{
+.my-menu-card.selected{
     background-color:rgb(134, 107, 70) ;
     color: #ffffff;
 }
 /* DOM CLASSES */
-
 
 .save-menu{
     display: flex;

@@ -1,8 +1,7 @@
 import { Menu } from "./Menu.js";
-import { showDishes } from "./utils.js";
-import { arrayMenu } from "./utils.js";
 
 const arrayDishes = [ 'comida', 'postre', 'bebida']; // tipos de categorias seleccionadas en createSelection() (nombres de imagenes)
+const arrayMenu = ['dishes','desserts','drinks']
 
 const menu = new Menu();
 
@@ -11,12 +10,32 @@ arrayDishes.forEach(category =>{
     menu.createSelection(category);
 });
 
+// Función que recorre las categorias:
+function showDishes(Menu){
+  arrayMenu.forEach(dish =>{
+    const menuElement = document.querySelector(`.menu-${dish}`);
+
+    Menu.dishes[dish].forEach(dishObject => {
+      const divELement = dishObject.createElement();
+      divELement.classList.add(`${dish}`); // <--
+      menuElement.append(divELement);
+    });
+  });
+}
+
 // 2. recorrer dishes.categoria y llamar a su metodo 
-// crearElemento usando la funcion showDishes
 showDishes(menu);
 
 // 3. Seleccionar un plato
-arrayMenu.forEach(element => {
-    // const dishElement = document.querySelector("")
-    menu.selectDishes(element);
-});
+arrayMenu.forEach(dish => {
+    menu.dishes[dish].forEach(dishObject =>{
+        dishObject.element.addEventListener("click", (event) => {
+        menu.selectDishes(dishObject);
+        console.log("Target:", event.currentTarget);
+      })
+    })
+})
+
+
+
+

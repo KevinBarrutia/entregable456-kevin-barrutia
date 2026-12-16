@@ -10,18 +10,6 @@ import { Dish } from "./dish.js"; // ¿?
     el método crearElemento de la clase Dish.
     5. Se muestran todo.
 */
-
-/**
- * !IMPORTANTE: entender la diferencia entre metodos que 
- * ! ingresan contenido a los atributos de clase sobre otros que
- * ! manipulan el contenido pero no directamente: en cambio
- * ! necesistan la instancia de la clase para funcionar.
- * ! Es decir trabajan sobre las propiedades con contenido antes completado
- * ! por los métodos que los llenan. 
- * 
- * ! Corrección: --> tiempos de ejecución.
- */
-
 export class Menu{
     constructor(){
         this.dishes = {
@@ -30,27 +18,23 @@ export class Menu{
             drinks : []
         };
         this.chosenDishes = {
-            dishes : [],
-            desserts : [],
-            drinks : []
+            dishes : null,
+            desserts : null,
+            drinks : null
         };
     };
 
-    // Método para seleccionar un plato y deseleccionar el resto:
-    // param category ``: clave de cada categoria de platos (de cada -array-) en el objeto literal dishes
-    selectDishes(category){
-        
+    selectDishes(dish){
+        // Desmarcamos por cada categoria
+        this.dishes[dish.category].forEach(d => {
+            d.selectDish(false);
+        })
+        // Marcamos la actual
+        dish.selectDish(true);
+
+        // Agregamos el dish marcado a chosenDishes
+        this.chosenDishes[dish.category] = dish;
     }
-
-
-    /* selectDishes(category){
-        this.dishes[category].forEach(dish => {
-            this.dishes[category].foreach(dish => { dish.classList.remove(".selected") });
-            // dish.classList.add(".selected");
-            selectDish(dish); 
-        });
-    } 
-    */
 
     // Método que genera una nueva selección aleatoria de platos sin repeticiones
     // Aquí categoria es el nombre que lleva la imagen
@@ -61,19 +45,19 @@ export class Menu{
             case 'comida':
                 arrayNumbers = randomNumberArray(4, 10);
                 arrayNumbers.forEach(number => {
-                    this.dishes.dishes.push(new Dish(category, number, category, `../img${category}${number}`));
+                    this.dishes.dishes.push(new Dish('dishes', number, category, `../img${category}${number}`));
                 });
                 break;
             case 'postre':
                 arrayNumbers = randomNumberArray(4, 10);
                 arrayNumbers.forEach(number => {
-                    this.dishes.desserts.push(new Dish(category, number, category, `../img${category}${number}`));
+                    this.dishes.desserts.push(new Dish('desserts', number, category, `../img${category}${number}`));
                 });
                 break;
             case 'bebida':
                 arrayNumbers = randomNumberArray(2, 5);
                 arrayNumbers.forEach(number => {
-                    this.dishes.drinks.push(new Dish(category, number, category, `../img${category}${number}`));
+                    this.dishes.drinks.push(new Dish('drinks', number, category, `../img${category}${number}`));
                 });
                 break;
             }
