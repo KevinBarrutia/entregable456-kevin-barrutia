@@ -1,5 +1,5 @@
-import { randomNumberArray } from "./utils.js";
-import { Dish } from "./dish.js"; // ¿?
+import { imageToCategory, randomNumberArray } from "./utils.js";
+import { Dish } from "./Dish.js";
 
 /* LÓGICA MOSTRAR COMIDAS ALEATORIAS:
     1. El método crearSelección en Menu.js llama a la función numerosAleatorios()
@@ -39,27 +39,19 @@ export class Menu{
     // Método que genera una nueva selección aleatoria de platos sin repeticiones
     // Aquí categoria es el nombre que lleva la imagen
     createSelection(category){
-        let arrayNumbers;
+        const arrayNumbers = category === 'bebida' 
+            ? randomNumberArray(2, 5) 
+            : randomNumberArray(4, 10);
+
+        this.dishes[imageToCategory(category)] = [];
         
-        switch (category) {
-            case 'comida':
-                arrayNumbers = randomNumberArray(4, 10);
-                arrayNumbers.forEach(number => {
-                    this.dishes.dishes.push(new Dish('dishes', number, category, `../img${category}${number}`));
-                });
-                break;
-            case 'postre':
-                arrayNumbers = randomNumberArray(4, 10);
-                arrayNumbers.forEach(number => {
-                    this.dishes.desserts.push(new Dish('desserts', number, category, `../img${category}${number}`));
-                });
-                break;
-            case 'bebida':
-                arrayNumbers = randomNumberArray(2, 5);
-                arrayNumbers.forEach(number => {
-                    this.dishes.drinks.push(new Dish('drinks', number, category, `../img${category}${number}`));
-                });
-                break;
-            }
+        arrayNumbers.forEach(number => {
+            this.dishes[imageToCategory(category)].push(
+                new Dish(
+                    `${imageToCategory(category)}`, 
+                    number, 
+                    category, 
+                    `../img/${category}${number}.png`));
+        })
     }
 }
