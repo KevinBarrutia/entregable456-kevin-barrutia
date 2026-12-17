@@ -4,182 +4,181 @@
 
 *,
 *::before,
-*::after{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /*----------------------------------
 --------- Valores principales -------
 ------------------------------------*/
 
-img{
-    width: 80px;
-    height: 50px;
+img {
+  width: 80px;
+  height: 50px;
 }
 
-body{
-    font-family:monospace, 'Courier New', Courier;
-    background-color: rgb(219, 193, 90);
-    line-height: 1.5;
-    margin: 0 auto;
-    max-width: 1000px;
+body {
+  font-family: monospace, "Courier New", Courier;
+  background-color: rgb(219, 193, 90);
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 1000px;
 }
 
 /*----------------------
 --------- Header -------
 ------------------------*/
 
-header{
-    color: antiquewhite;
-    background-color: rgb(47, 37, 6);
-    margin: 1rem auto;
-    border-radius: 7px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem 1rem;
+header {
+  color: antiquewhite;
+  background-color: rgb(47, 37, 6);
+  margin: 1rem auto;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1rem;
 }
 
 /*----------------------------------
 --------- Contenido Principal -------
 ------------------------------------*/
 
-.layout{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    align-items: start;
-    justify-content: center;
-    gap: 2.5rem;
+.layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  justify-content: center;
+  gap: 2.5rem;
 }
 
 /*---------------------
 --------- CARTA -------
 -----------------------*/
 
-.nav-menu{
-    border: 1px solid rgb(208, 184, 184);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.nav-menu {
+  border: 1px solid rgb(208, 184, 184);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-.nav-menu h2, button{
-    margin: 0.5rem 1rem;
+.nav-menu h2,
+button {
+  margin: 0.5rem 1rem;
 }
 
-.menu{
-    border: 1px solid rgb(208, 184, 184);
-    border-radius: 7px;
-    background-color: #d4cdab;
-    color: #000000;
-    padding: 1rem;
+.menu {
+  border: 1px solid rgb(208, 184, 184);
+  border-radius: 7px;
+  background-color: #d4cdab;
+  color: #000000;
+  padding: 1rem;
 }
 
 h3 {
-    padding: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
 }
 
 .menu-dishes,
 .menu-desserts,
-.menu-drinks{
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 1rem;
-    padding: 1rem;
+.menu-drinks {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 1rem;
 }
 
 /* DOM CLASSES */
-.menu-card{
-    background-color: rgb(192, 212, 119);
-    border: 1px solid rgb(208, 184, 184);
-    padding: 0.5rem 0.5rem;
-    display: grid;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto;
-    max-width: 100px;
-    color: #000000;
+.menu-card {
+  background-color: rgb(192, 212, 119);
+  border: 1px solid rgb(208, 184, 184);
+  padding: 0.5rem 0.5rem;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 100px;
+  color: #000000;
 }
 
-.menu-card:hover{
-    background-color:rgb(134, 107, 70) ;
-    color: #ffffff;
-    cursor: pointer;
+.menu-card:hover {
+  background-color: rgb(134, 107, 70);
+  color: #ffffff;
+  cursor: pointer;
 }
 
-.menu-card.selected{
-    background-color:rgb(134, 107, 70) ;
-    color: #ffffff;
+.menu-card.selected {
+  background-color: rgb(134, 107, 70);
+  color: #ffffff;
 }
 /* DOM CLASSES */
-
 
 /*---------------------
 --------- MENÚ -------
 -----------------------*/
 
-.my-menu-header{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.my-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.my-menu{
-    padding: 0.5rem 1rem;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
+.my-menu {
+  padding: 0.5rem 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
 }
 
 /* DOM CLASSES */
-.my-menu-card{
-    background-color: rgb(192, 212, 119);
-    border: 1px solid rgb(208, 184, 184);
-    padding: 0.5rem 1rem;
-    display: grid;
-    justify-content: center;
-    align-items: center;
+.my-menu-card {
+  background-color: rgb(192, 212, 119);
+  border: 1px solid rgb(208, 184, 184);
+  padding: 0.5rem 1rem;
+  display: grid;
+  justify-content: center;
+  align-items: center;
 }
 
-.my-menu-card:hover{
-    background-color:rgb(134, 107, 70) ;
-    color: #ffffff;
-    cursor: pointer;
+.my-menu-card:hover {
+  background-color: rgb(134, 107, 70);
+  color: #ffffff;
+  cursor: pointer;
 }
 
-.my-menu-card.selected{
-    background-color:rgb(134, 107, 70) ;
-    color: #ffffff;
+.my-menu-card.selected {
+  background-color: rgb(134, 107, 70);
+  color: #ffffff;
 }
 /* DOM CLASSES */
 
-.save-menu{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1.5rem;
-    margin-top: 1rem;
+.save-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  margin-top: 1rem;
 }
 
-.save-menu button{
-    padding: 0.5rem;
+.save-menu button {
+  padding: 0.5rem;
 }
 
 /*---------------------
 --------- FOOTER -------
 -----------------------*/
 
-footer{
-    color: antiquewhite;
-    background-color: rgb(47, 37, 6);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 1rem;
-    padding: 0.5rem 1rem;
-    border-radius: 7px;
-
+footer {
+  color: antiquewhite;
+  background-color: rgb(47, 37, 6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 7px;
 }

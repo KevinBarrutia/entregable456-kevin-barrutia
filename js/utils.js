@@ -15,13 +15,17 @@ export function randomNumberArray(quantityReturn, maxNumber) {
 }
 
 export function categoryToImageName(category) {
-  return category === "dishes" ? "comida"
-    : category === "desserts" ? "postre"
+  return category === "dishes"
+    ? "comida"
+    : category === "desserts"
+      ? "postre"
       : "bebida";
 }
 
-export function imageToCategory(imageName){
-  return imageName === "comida" ? "dishes"
-    : imageName === "postre" ? "desserts"
+export function imageToCategory(imageName) {
+  return imageName === "comida"
+    ? "dishes"
+    : imageName === "postre"
+      ? "desserts"
       : "drinks";
 }
